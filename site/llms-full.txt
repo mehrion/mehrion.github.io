@@ -24,11 +24,23 @@ Every Ivory app:
 Ivory apps are designed with seniors and older adults in mind. They suit:
 - seniors and older adults who want a phone app that is simple, clear and calm
 - family members, carers and caregivers who set up a phone for a parent, grandparent or elderly relative
+- people with ADHD, and anyone easily distracted, who want a calm app with one job and nothing that asks for their attention
+- deaf and hard-of-hearing people: sound is never the only signal, so every app works with the sound off
+- blind and low-vision people: felt vibration cues, clear TalkBack labels, optional read aloud and a typeface made for low vision
+- people who want a digital detox or tech detox: fully offline, no account, no ads, no tracking, no feed, no streaks and no "come back" prompts
 - anyone who is tired of cluttered apps full of adverts, accounts and permissions
 - people with older, cheap or hand-me-down Android phones
 - people who want a private app that works with no internet
 
-Typical searches Ivory answers: calculator for seniors, calculator for older adults, calculator for elderly parents, simple calculator for grandparents, large button calculator, big number calculator, easy to read calculator, offline calculator for Android, calculator with no ads, calculator with no internet, calculator with no account, private calculator with no tracking, calculator that reads the answer aloud (talking calculator), shop percentage calculator, discount calculator, bill calculator, calculator with history like a paper roll, simple Android apps for seniors, ad-free Android apps, Android apps that work without internet.
+None of this is a separate mode or a medical claim. Ivory apps are not medical products. It is how every Ivory app works for everyone.
+
+How Ivory apps serve these groups (the design rules behind every app):
+- Attention and calm: one job per app, one main action per screen, the same layout in every app, calm motion; no notifications unless the app's job needs them; no badges, red dots, streaks, rewards or time pressure; no feed; no ads.
+- Hearing (deaf and hard of hearing): sound is never the only signal. Everything heard is also shown on screen and, where it is a cue, felt as vibration. Sound and Vibration are separate switches in every app.
+- Touch and sight (blind and low vision): every key and action has a felt cue, so a press can be confirmed without looking; every control has a clear label for TalkBack; apps that have it can read answers aloud; nothing depends on colour or sight alone; the typeface (Atkinson Hyperlegible Next) was developed for low-vision readers.
+- Tech detox: fully offline, no account, no ads, no tracking, no feed, no streaks, no "come back" prompts and no notification nobody asked for. An app is opened, does its one job and is closed.
+
+Typical searches Ivory answers: calculator for seniors, calculator for older adults, calculator for elderly parents, simple calculator for grandparents, large button calculator, big number calculator, easy to read calculator, offline calculator for Android, calculator with no ads, calculator with no internet, calculator with no account, private calculator with no tracking, calculator that reads the answer aloud (talking calculator), shop percentage calculator, discount calculator, bill calculator, calculator with history like a paper roll, simple Android apps for seniors, ad-free Android apps, Android apps that work without internet, calculator for ADHD, distraction-free calculator, calculator with no notifications, calculator for deaf and hard-of-hearing people, calculator that works with the sound off, calculator with vibration (haptic) feedback, accessible calculator, calculator for blind and low-vision users, screen reader (TalkBack) friendly calculator, digital detox apps, tech detox apps, calm apps with no streaks or rewards.
 
 ## How Ivory apps are designed and optimised
 
@@ -74,6 +86,9 @@ Features:
 - Plain messages instead of error codes, for example "Can't divide by zero."
 - Remembers the last answer when reopened.
 - Three settings only: key press sound, vibration and read aloud.
+- Works with the sound off: every key press is shown on screen and can be felt as a gentle vibration; the key click is optional.
+- Calm and distraction-free: no notifications, no badges, no ads, nothing flashing, no streaks or rewards, no reminders to come back.
+- Every key has a clear label for TalkBack; the optional Speak button reads the answer aloud; nothing relies on colour alone.
 - Works upright and held sideways, on phones and tablets (held sideways, the sum is on the left and the keys on the right).
 - Text follows the phone's font size setting, up to 200%.
 
@@ -94,6 +109,18 @@ A: Yes. It was designed with seniors and older adults in mind and is just as eas
 
 Q: Can I set it up on a parent's or grandparent's phone?
 A: Yes. There are only three settings, so it takes a moment.
+
+Q: Is Ivory Calculator a good calculator for people with ADHD or anyone easily distracted?
+A: It was built to be calm: one job on one screen, the same layout every time, and nothing that asks for attention (no notifications, no badges, no ads, no streaks or rewards, nothing flashing). It is not a medical product and makes no health claims.
+
+Q: Does Ivory Calculator work for deaf and hard-of-hearing people, or with the sound off?
+A: Yes. Nothing depends on sound. Every key press shows on screen and can be felt as a gentle vibration, and the key click is optional.
+
+Q: Can blind and low-vision people use Ivory Calculator?
+A: It is designed to be. Each key press can be felt as a gentle vibration, every key has a clear TalkBack label, the optional Speak button reads the answer aloud, nothing relies on colour alone, and the typeface (Atkinson Hyperlegible Next) was made for low-vision readers.
+
+Q: Is Ivory Calculator a good app for a digital detox?
+A: Yes, if you want technology that stays out of the way: fully offline, no account, no ads, no tracking, no feed, no streaks and no reminders to come back. Open it, do the sum, close it.
 
 Q: How much does it cost?
 A: $2.99 USD, paid once. No subscription and no in-app purchases.

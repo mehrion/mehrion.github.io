@@ -27,6 +27,12 @@ const TECHNICAL_TERMS = [/\b\d+\s?(?:dp|sp)\b/i, /kotlin/i, /jetpack/i, /manifes
 // The contact address may appear in exactly one place (owner rule).
 const EMAIL = 'arsalan.rex.cloud@gmail.com';
 const EMAIL_PAGE = 'contact.html';
+// Who the apps are for is a quiet message (owner rule): never in a title, meta description, social text or h1.
+const AUDIENCE_WORDS = /\b(?:seniors?|older adults?|elderly|ADHD|deaf|hard[- ]of[- ]hearing|blind|low[- ]vision|disabled|disabilit\w*|detox)\b/i;
+// No medical, therapy or treatment claims anywhere visible (Play policy; Ivory rules.md, Positioning).
+const MEDICAL_CLAIMS = /\b(?:cures?|cured|therapy|therapeutic|treatment|heals?|healing|clinically|symptoms?)\b/i;
+// Crawlers that must stay explicitly allowed in robots.txt.
+const CRAWLERS = ['Googlebot', 'Bingbot', 'Applebot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'CCBot'];
 
 const read = (p) => readFileSync(p, 'utf8');
 
@@ -121,6 +127,15 @@ function check() {
             const desc = /<meta name="description" content="([^"]+)">/.exec(html)?.[1] ?? '';
             if (desc.length > 170) errors.push(`${p}: meta description is ${desc.length} characters (keep it at 170 or fewer)`);
             if (!html.includes('application/ld+json')) errors.push(`${p}: missing JSON-LD structured data`);
+
+            // Audience words stay out of the places people and search results read first.
+            const quiet = [title, desc, ...[...html.matchAll(/<meta (?:property|name)="(?:og|twitter):[a-z:]+" content="([^"]+)">/g)].map((m) => m[1]),
+                ...[...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => m[1].replace(/<[^>]+>/g, ''))];
+            for (const text of quiet) {
+                const hit = AUDIENCE_WORDS.exec(text);
+                if (hit) errors.push(`${p}: audience wording ("${hit[0]}") in a title, meta description, social tag or h1; keep it in keywords, JSON-LD, FAQ, llms files and quiet body copy`);
+            }
+            if (/<meta name="robots" content="[^"]*noindex/i.test(html)) errors.push(`${p}: indexable page is marked noindex`);
         }
         for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
             try { JSON.parse(m[1]); } catch (e) { errors.push(`${p}: invalid JSON-LD (${e.message})`); }
@@ -135,6 +150,8 @@ function check() {
             const hit = re.exec(visible);
             if (hit) errors.push(`${p}: technical wording in visible text ("${hit[0]}"); keep it in meta/JSON-LD/llms files`);
         }
+        const medical = MEDICAL_CLAIMS.exec(visible.replace(/<[^>]+>/g, ' '));
+        if (medical) errors.push(`${p}: possible medical or treatment claim in visible text ("${medical[0]}"); the apps make no such claims`);
 
         // General pages talk about Ivory as a whole, never about one product.
         if (GENERAL_PAGES.includes(p.slice(1))) {
@@ -179,6 +196,35 @@ function check() {
         }
     } else {
         errors.push('missing sitemap.xml');
+    }
+
+    // Crawlability: robots.txt, sitemap and llms.txt must lead crawlers to real, indexable pages.
+    const robotsFile = join(SITE, 'robots.txt');
+    if (existsSync(robotsFile)) {
+        const robots = read(robotsFile);
+        if (!robots.includes(`Sitemap: ${ORIGIN}/sitemap.xml`)) errors.push(`robots.txt: must declare "Sitemap: ${ORIGIN}/sitemap.xml"`);
+        if (/^\s*Disallow:\s*\S/im.test(robots)) errors.push('robots.txt: the site is fully public; remove every Disallow rule');
+        for (const bot of CRAWLERS) {
+            if (!new RegExp(`User-agent:\\s*${bot}\\s*\\n\\s*Allow:\\s*/`, 'i').test(robots)) errors.push(`robots.txt: ${bot} must be explicitly allowed`);
+        }
+    }
+    if (existsSync(sitemapFile)) {
+        for (const m of read(sitemapFile).matchAll(/<loc>([^<]+)<\/loc>/g)) {
+            if (!m[1].startsWith(ORIGIN)) { errors.push(`sitemap.xml: ${m[1]} is not on ${ORIGIN}`); continue; }
+            const rel = m[1].slice(ORIGIN.length);
+            const target = join(SITE, rel.endsWith('/') ? `${rel}index.html` : rel);
+            if (!existsSync(target)) errors.push(`sitemap.xml: ${m[1]} does not exist`);
+        }
+    }
+    const llms = existsSync(join(SITE, 'llms.txt')) ? read(join(SITE, 'llms.txt')) : '';
+    if (!/^# \S/.test(llms) || !/^> \S/m.test(llms)) errors.push('llms.txt: must start with a "# Title" line and a "> summary" line');
+    for (const name of ['llms.txt', 'llms-full.txt']) {
+        const text = existsSync(join(SITE, name)) ? read(join(SITE, name)) : '';
+        for (const m of text.matchAll(/\]\((https:\/\/mehrion\.github\.io[^)#\s]*)/g)) {
+            const rel = m[1].slice(ORIGIN.length);
+            const target = join(SITE, rel === '' || rel.endsWith('/') ? `${rel}index.html` : rel);
+            if (!existsSync(target)) errors.push(`${name}: link ${m[1]} does not exist`);
+        }
     }
 
     if (errors.length) {
