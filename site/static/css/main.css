@@ -761,13 +761,6 @@ a.card {
     margin: 0;
 }
 
-.screenshots figcaption {
-    margin-top: 10px;
-    font-size: 0.85rem;
-    line-height: 1.5;
-    color: var(--ink-soft);
-}
-
 @media (max-width: 992px) {
     .screenshots {
         display: flex;
@@ -777,9 +770,7 @@ a.card {
 
     .screenshots figure { flex: 0 0 auto; }
     .screenshots img { width: auto; height: 420px; }
-    .screenshots figcaption { max-width: 236px; }
     .screenshots-wide img { width: min(520px, 82vw); height: auto; }
-    .screenshots-wide figcaption { max-width: min(520px, 82vw); }
 }
 
 .gallery-title {

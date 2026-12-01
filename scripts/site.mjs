@@ -152,6 +152,8 @@ function check() {
             if (boxes !== 6) errors.push(`${p}: "What it does." must have exactly 6 boxes (found ${boxes})`);
             if (/Policies &amp; support/.test(html)) errors.push(`${p}: product pages must not have a "Policies & support." section`);
             if (/tablet-10|10-inch/.test(html)) errors.push(`${p}: 10-inch tablet pictures are not used`);
+            // Owner rule: no visible text after images (no captions under screenshots).
+            if (/<figcaption/.test(html)) errors.push(`${p}: no visible text after images: remove <figcaption>`);
         }
 
         // Internal link / asset targets must exist.
