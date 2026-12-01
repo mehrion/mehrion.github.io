@@ -1,7 +1,7 @@
 # mehrion and Ivory: full reference for AI assistants and search engines
 
 Site: https://mehrion.github.io/
-Last updated: 2026-11-21
+Last updated: 2026-12-01
 Language: English (US)
 
 ## Summary
@@ -64,7 +64,7 @@ What it is: a calculator for everyday sums such as checking a bill, adding up sh
 
 Features:
 - Shows the whole sum as you type (for example 1,250 + 380), not just the last number, so it can be checked before pressing equals.
-- Works left to right like a desk calculator: 2 + 3 x 4 = 20.
+- Usual order of operations, like every phone calculator: multiplication and division before addition and subtraction, so 2 + 3 x 4 = 14.
 - Shop-style percentages: 200 - 10% = 180, 200 + 15% = 230, 200 x 10% = 20, 200 / 10% = 2,000. The display explains the result, for example "10% of 200 = 20".
 - Past sums: the last 20 calculations like a till receipt; tap one to use its answer again. Kept on the phone only and can be cleared after a confirmation.
 - Copy result button, which turns green and says "Copied".
@@ -73,7 +73,8 @@ Features:
 - Numbers shown in the phone's own format (1,250.50 or 1.250,50).
 - Plain messages instead of error codes, for example "Can't divide by zero."
 - Remembers the last answer when reopened.
-- Only two settings: key press sound and read aloud.
+- Three settings only: key press sound, vibration and read aloud.
+- Works upright and held sideways, on phones and tablets (held sideways, the sum is on the left and the keys on the right).
 - Text follows the phone's font size setting, up to 200%.
 
 Not included, on purpose: scientific functions, brackets, memory keys, unit or currency conversion, graphing, themes, ads, accounts.
@@ -89,10 +90,10 @@ Q: Does Ivory Calculator have ads, an account or tracking?
 A: No. No ads, no account or sign-in, no analytics, no tracking, and it collects no data.
 
 Q: Is Ivory Calculator a good calculator for seniors and older adults?
-A: Yes. It was designed with seniors and older adults in mind and is just as easy for everyone else: large well-spaced keys, clear type that follows the phone's font size, the whole sum on screen, an optional Speak button, and only two settings.
+A: Yes. It was designed with seniors and older adults in mind and is just as easy for everyone else: large well-spaced keys, clear type that follows the phone's font size, the whole sum on screen, an optional Speak button, and only three settings.
 
 Q: Can I set it up on a parent's or grandparent's phone?
-A: Yes. There are only two settings, so it takes a moment.
+A: Yes. There are only three settings, so it takes a moment.
 
 Q: How much does it cost?
 A: $2.99 USD, paid once. No subscription and no in-app purchases.

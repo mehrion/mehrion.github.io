@@ -48,7 +48,7 @@
           "about": { "@id": "https://mehrion.github.io/calculator/#app" },
           "breadcrumb": { "@id": "https://mehrion.github.io/calculator/#breadcrumb" },
           "primaryImageOfPage": { "@type": "ImageObject", "url": "https://mehrion.github.io/assets/images/og-calculator.jpg", "width": 1200, "height": 630 },
-          "dateModified": "2026-11-21"
+          "dateModified": "2026-12-01"
         },
         {
           "@type": "BreadcrumbList",
@@ -65,7 +65,7 @@
           "name": "Ivory Calculator",
           "alternateName": ["Calculator by mehrion", "Ivory Calculator for Android"],
           "url": "https://mehrion.github.io/calculator/",
-          "description": "Ivory Calculator is a calm, simple calculator for Android phones and tablets. It shows the whole sum as you type, works left to right like a desk calculator, handles percentages the way a shop does, keeps the last 20 sums like a till receipt and can read the answer aloud. It has no ads, no account, no tracking and no internet permission, so it works fully offline.",
+          "description": "Ivory Calculator is a calm, simple calculator for Android phones and tablets. It shows the whole sum as you type, works the way every phone calculator does (multiplication and division before addition and subtraction), handles percentages the way a shop does, keeps the last 20 sums like a till receipt and can read the answer aloud. It has no ads, no account, no tracking and no internet permission, so it works fully offline.",
           "image": "https://mehrion.github.io/assets/images/apps/calculator/icon-512.png",
           "applicationCategory": "UtilitiesApplication",
           "applicationSubCategory": "Calculator",
@@ -79,11 +79,11 @@
             { "@type": "PropertyValue", "name": "Package ID", "value": "com.mehrion.calculator" },
             { "@type": "PropertyValue", "name": "Minimum Android version", "value": "8.0 (API 26)" },
             { "@type": "PropertyValue", "name": "INTERNET permission", "value": "Not declared in the merged manifest (debug or release)" },
-            { "@type": "PropertyValue", "name": "Arithmetic", "value": "Exact decimal arithmetic (BigDecimal, 40-digit working precision, rounded once); answers up to 15 digits and 12 decimals; evaluated left to right; shop-style percent" },
+            { "@type": "PropertyValue", "name": "Arithmetic", "value": "Exact decimal arithmetic (BigDecimal, 40-digit working precision, rounded once); answers up to 15 digits and 12 decimals; usual order of operations (multiplication and division before addition and subtraction); shop-style percent" },
             { "@type": "PropertyValue", "name": "Typeface", "value": "Atkinson Hyperlegible Next, bundled, text 18sp minimum, body 22sp, follows system font size up to 200% (display and keypad symbols stop at 1.3x)" },
             { "@type": "PropertyValue", "name": "Touch targets", "value": "At least 64dp, 16dp gaps, single tap; 22 tappable things on the main screen; 4 x 5 keypad with 72dp keys" },
             { "@type": "PropertyValue", "name": "Modules", "value": "Kotlin and Jetpack Compose; :apps:calculator shell and :feature:calculator" },
-            { "@type": "PropertyValue", "name": "Testing", "value": "114 JVM unit tests and 59 on-device UI tests; release build about 1.1 MB, cold start about 1 second, about 21 MB memory" }
+            { "@type": "PropertyValue", "name": "Testing", "value": "120 JVM unit tests and 86 on-device UI tests; release build about 1.1 MB, cold start about 1 second, about 21 MB memory" }
           ],
           "isAccessibleForFree": false,
           "offers": { "@type": "Offer", "price": "2.99", "priceCurrency": "USD", "description": "One-time purchase. No subscription, no in-app purchases, no ads." },
@@ -92,7 +92,7 @@
             "Works fully offline: no internet permission",
             "No ads, no account, no tracking, no data collected",
             "Shows the whole sum as you type",
-            "Left-to-right evaluation like a desk calculator",
+            "Usual order of operations, like every phone calculator: 2 + 3 x 4 = 14",
             "Shop-style percentages: 200 - 10% = 180",
             "Past sums: the last 20 calculations like a till receipt",
             "Copy result button",
@@ -101,7 +101,8 @@
             "Numbers in your phone's own format",
             "Plain-language messages instead of error codes",
             "Text follows the phone's font size setting up to 200%",
-            "Only two settings: key sound and read aloud",
+            "Works upright and held sideways, on phones and tablets",
+            "Only three settings: key press sound, vibration and read aloud",
             "Small download of about 1 MB that starts quickly on older phones"
           ],
           "keywords": "calculator for seniors, calculator for older adults, calculator for elderly, simple calculator for elderly parents, large button calculator, big number calculator, offline calculator, calculator no ads, calculator no internet, calculator no account, private calculator, percentage calculator, shop percentage, calculator with history, talking calculator",
@@ -109,7 +110,7 @@
             { "@type": "ImageObject", "url": "https://mehrion.github.io/assets/images/apps/calculator/phone-01-everyday-sum.webp", "caption": "Just the numbers: 1,250 + 380 = 1,630" },
             { "@type": "ImageObject", "url": "https://mehrion.github.io/assets/images/apps/calculator/phone-02-past-sums.webp", "caption": "Past sums, like a till receipt" },
             { "@type": "ImageObject", "url": "https://mehrion.github.io/assets/images/apps/calculator/phone-03-percent-sum.webp", "caption": "Percentages the way a shop does them: 200 - 10% = 180" },
-            { "@type": "ImageObject", "url": "https://mehrion.github.io/assets/images/apps/calculator/phone-04-settings.webp", "caption": "Two simple settings: key sound and read aloud" },
+            { "@type": "ImageObject", "url": "https://mehrion.github.io/assets/images/apps/calculator/phone-04-settings.webp", "caption": "Three simple settings: key sound, vibration and read aloud" },
             { "@type": "ImageObject", "url": "https://mehrion.github.io/assets/images/apps/calculator/phone-05-read-aloud.webp", "caption": "Read aloud speaks the answer" }
           ],
           "author": { "@type": "Organization", "name": "mehrion", "url": "https://mehrion.github.io/" },
@@ -120,13 +121,14 @@
           "@type": "FAQPage",
           "@id": "https://mehrion.github.io/calculator/#faq",
           "mainEntity": [
-            { "@type": "Question", "name": "What is Ivory Calculator?", "acceptedAnswer": { "@type": "Answer", "text": "Ivory Calculator is a simple calculator app for Android phones and tablets, made by mehrion. It is built for everyday sums such as a bill, the shopping, change or a discount. It works like a desk calculator: it shows the whole sum, calculates from left to right and handles percentages the way a shop till does." } },
+            { "@type": "Question", "name": "What is Ivory Calculator?", "acceptedAnswer": { "@type": "Answer", "text": "Ivory Calculator is a simple calculator app for Android phones and tablets, made by mehrion. It is built for everyday sums such as a bill, the shopping, change or a discount. It works like a phone calculator: it shows the whole sum, follows the usual order of operations and handles percentages the way a shop till does." } },
             { "@type": "Question", "name": "Does Ivory Calculator need the internet?", "acceptedAnswer": { "@type": "Answer", "text": "No. The app never connects to the internet, so it works fully offline, including in airplane mode." } },
             { "@type": "Question", "name": "Does Ivory Calculator have ads, an account or tracking?", "acceptedAnswer": { "@type": "Answer", "text": "No. There are no ads, no account or sign-in, no analytics and no tracking. The app asks for no permissions and collects no data. Nothing leaves your phone." } },
-            { "@type": "Question", "name": "Is Ivory Calculator a good calculator for seniors and older adults?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The keys are large and well spaced, the text is clear and follows your phone's font size setting, the whole sum stays on screen so it can be checked, and an optional Speak button reads the answer aloud. There are only two settings." } },
-            { "@type": "Question", "name": "Can I set it up on a parent's or grandparent's phone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. There are only two settings, key press sound and read aloud, so setting it up for a parent, grandparent or elderly relative takes a moment. Choose them once and it is ready." } },
+            { "@type": "Question", "name": "Is Ivory Calculator a good calculator for seniors and older adults?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The keys are large and well spaced, the text is clear and follows your phone's font size setting, the whole sum stays on screen so it can be checked, and an optional Speak button reads the answer aloud. There are only three settings." } },
+            { "@type": "Question", "name": "Can I set it up on a parent's or grandparent's phone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. There are only three settings, key press sound, vibration and read aloud, so setting it up for a parent, grandparent or elderly relative takes a moment. Choose them once and it is ready." } },
             { "@type": "Question", "name": "How do percentages work?", "acceptedAnswer": { "@type": "Answer", "text": "They work like a shop calculator: 200 - 10% = 180, 200 + 15% = 230, 200 x 10% = 20 and 200 / 10% = 2,000. The display explains the result, for example '10% of 200 = 20'." } },
-            { "@type": "Question", "name": "In what order does it calculate?", "acceptedAnswer": { "@type": "Answer", "text": "From left to right, like a desk calculator, so 2 + 3 x 4 = 20." } },
+            { "@type": "Question", "name": "In what order does it calculate?", "acceptedAnswer": { "@type": "Answer", "text": "The usual order, like every phone calculator: multiplication and division come before addition and subtraction, so 2 + 3 x 4 = 14." } },
+            { "@type": "Question", "name": "Does it work held sideways and on a tablet?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It turns with your phone or tablet. Held sideways, the sum and its buttons sit on the left and the keys on the right, with everything in view at once. Whatever you were doing is kept when you turn it." } },
             { "@type": "Question", "name": "Does it keep a history of my sums?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Past sums keeps the last 20 calculations like a till receipt, and you can tap one to use its answer again. It is kept on your phone only and can be cleared at any time, after a confirmation." } },
             { "@type": "Question", "name": "How accurate is it?", "acceptedAnswer": { "@type": "Answer", "text": "It is exact, so 0.1 + 0.2 is exactly 0.3 and everyday money sums come out right." } },
             { "@type": "Question", "name": "How much does Ivory Calculator cost?", "acceptedAnswer": { "@type": "Answer", "text": "The price is 2.99 US dollars, paid once. There is no subscription, no in-app purchase and no advertising. Local prices and taxes vary by country." } },
@@ -225,8 +227,8 @@
                     <figcaption>Percentages, the way a shop does them: 200 &minus; 10% = 180.</figcaption>
                 </figure>
                 <figure>
-                    <img src="/assets/images/apps/calculator/phone-04-settings.webp" alt="The Settings screen with only two options: key press sound and read aloud" width="720" height="1280" loading="lazy" decoding="async">
-                    <figcaption>Two simple settings: key sound and read aloud. That is all.</figcaption>
+                    <img src="/assets/images/apps/calculator/phone-04-settings.webp" alt="The Settings screen with three options: key press sound, vibration and read aloud" width="720" height="1280" loading="lazy" decoding="async">
+                    <figcaption>Three simple settings: sound, vibration and read aloud. That is all.</figcaption>
                 </figure>
                 <figure>
                     <img src="/assets/images/apps/calculator/phone-05-read-aloud.webp" alt="The calculator showing 6 times 7 equals 42 with a Speak button that reads the answer aloud" width="720" height="1280" loading="lazy" decoding="async">
@@ -237,11 +239,11 @@
             <h3 class="gallery-title">On a tablet</h3>
             <div class="screenshots screenshots-wide">
                 <figure>
-                    <img src="/assets/images/apps/calculator/tablet-01-percent-sum.webp" alt="Ivory Calculator on an Android tablet showing 200 minus 10 percent beside the Past sums list" width="1280" height="720" loading="lazy" decoding="async">
-                    <figcaption>Percent sum beside Past sums.</figcaption>
+                    <img src="/assets/images/apps/calculator/tablet-01-percent-sum.webp" alt="Ivory Calculator on an Android tablet held sideways, showing 200 minus 10 percent equals 180 with the sum on the left and the keys on the right" width="1280" height="720" loading="lazy" decoding="async">
+                    <figcaption>Held sideways: the sum on the left, the keys on the right.</figcaption>
                 </figure>
                 <figure>
-                    <img src="/assets/images/apps/calculator/tablet-02-read-aloud.webp" alt="Ivory Calculator on an Android tablet showing 6 times 7 equals 42 with Speak, beside Settings" width="1280" height="720" loading="lazy" decoding="async">
+                    <img src="/assets/images/apps/calculator/tablet-02-read-aloud.webp" alt="Two Android tablets held upright: Ivory Calculator showing 6 times 7 equals 42 with a Speak button, beside the Settings screen" width="1280" height="720" loading="lazy" decoding="async">
                     <figcaption>Read aloud beside Settings.</figcaption>
                 </figure>
             </div>
@@ -271,22 +273,24 @@
         <p>It is part of <strong>Ivory</strong>, a family of calm, simple, private Android apps made by <a href="/about.html">mehrion</a>. Like every Ivory app it has no ads, no account, no tracking and no internet, and it is built to run well on small, older phones.</p>
 
         <h2 id="who">Who it is for.</h2>
-        <p>Ivory Calculator is designed with seniors and older adults in mind, and it is just as easy for everyone else. It also suits family members who set up a phone for a parent or grandparent: there are only two settings, so it is ready in a moment. If you are tired of calculators full of adverts and permissions, it is for you too.</p>
+        <p>Ivory Calculator is designed with seniors and older adults in mind, and it is just as easy for everyone else. It also suits family members who set up a phone for a parent or grandparent: there are only three settings, so it is ready in a moment. If you are tired of calculators full of adverts and permissions, it is for you too.</p>
         <ul>
             <li>Clear type with generous spacing, and text that follows your phone&rsquo;s text size setting.</li>
             <li>Large, well-spaced keys that keep the same size and place in every state.</li>
             <li>The whole calculator on one screen at normal text size, with no hidden menus.</li>
             <li>A light, calm look with strong contrast.</li>
+            <li>A soft key click and a gentle vibration, each of which you can switch off in Settings.</li>
+            <li>Works upright and held sideways, on phones and tablets.</li>
         </ul>
 
         <h2 id="examples">Examples.</h2>
-        <p>It evaluates left to right, like a desk calculator, and treats percent the way a shop calculator does.</p>
+        <p>It follows the usual order of operations, as every phone calculator does, and treats percent the way a shop calculator does.</p>
         <table>
             <thead>
                 <tr><th>You type</th><th>You get</th><th>Why</th></tr>
             </thead>
             <tbody>
-                <tr><td>2 + 3 &times; 4</td><td>20</td><td>Left to right, as on a desk calculator</td></tr>
+                <tr><td>2 + 3 &times; 4</td><td>14</td><td>Multiplication comes first, as on every phone calculator</td></tr>
                 <tr><td>200 &minus; 10%</td><td>180</td><td>A 10% discount</td></tr>
                 <tr><td>200 + 15%</td><td>230</td><td>Adding 15% (tax or a tip)</td></tr>
                 <tr><td>200 &times; 10%</td><td>20</td><td>10% of 200</td></tr>
@@ -298,7 +302,7 @@
         </table>
 
         <h2 id="privacy">Private and offline.</h2>
-        <p>Ivory Calculator never connects to the internet, so it cannot send anything anywhere. It asks for no permissions at all, and it has no ads, no account and no tracking. Your past sums and two settings stay on your phone and disappear when you uninstall the app. Read the <a href="/privacy-policy.html">Privacy Policy</a> for the details.</p>
+        <p>Ivory Calculator never connects to the internet, so it cannot send anything anywhere. It asks for no permissions at all, and it has no ads, no account and no tracking. Your past sums and three settings stay on your phone and disappear when you uninstall the app. Read the <a href="/privacy-policy.html">Privacy Policy</a> for the details.</p>
 
         <h2 id="details">App details.</h2>
         <table>
@@ -320,7 +324,7 @@
         <div class="faq">
             <details>
                 <summary>What is Ivory Calculator?</summary>
-                <p>Ivory Calculator is a simple calculator app for Android phones and tablets, made by mehrion. It is built for everyday sums such as a bill, the shopping, change or a discount. It works like a desk calculator: it shows the whole sum, calculates from left to right and handles percentages the way a shop till does.</p>
+                <p>Ivory Calculator is a simple calculator app for Android phones and tablets, made by mehrion. It is built for everyday sums such as a bill, the shopping, change or a discount. It works like a phone calculator: it shows the whole sum, follows the usual order of operations and handles percentages the way a shop till does.</p>
             </details>
             <details>
                 <summary>Does Ivory Calculator need the internet?</summary>
@@ -332,11 +336,11 @@
             </details>
             <details>
                 <summary>Is Ivory Calculator a good calculator for seniors and older adults?</summary>
-                <p>Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The keys are large and well spaced, the text is clear and follows your phone&rsquo;s font size setting, the whole sum stays on screen so it can be checked, and an optional Speak button reads the answer aloud. There are only two settings.</p>
+                <p>Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The keys are large and well spaced, the text is clear and follows your phone&rsquo;s font size setting, the whole sum stays on screen so it can be checked, and an optional Speak button reads the answer aloud. There are only three settings.</p>
             </details>
             <details>
                 <summary>Can I set it up on a parent&rsquo;s or grandparent&rsquo;s phone?</summary>
-                <p>Yes. There are only two settings, key press sound and read aloud, so setting it up for a parent, grandparent or elderly relative takes a moment. Choose them once and it is ready.</p>
+                <p>Yes. There are only three settings, key press sound, vibration and read aloud, so setting it up for a parent, grandparent or elderly relative takes a moment. Choose them once and it is ready.</p>
             </details>
             <details>
                 <summary>How do percentages work?</summary>
@@ -344,7 +348,11 @@
             </details>
             <details>
                 <summary>In what order does it calculate?</summary>
-                <p>From left to right, like a desk calculator, so 2 + 3 &times; 4 = 20.</p>
+                <p>The usual order, like every phone calculator: multiplication and division come before addition and subtraction, so 2 + 3 &times; 4 = 14.</p>
+            </details>
+            <details>
+                <summary>Does it work held sideways and on a tablet?</summary>
+                <p>Yes. It turns with your phone or tablet. Held sideways, the sum and its buttons sit on the left and the keys on the right, with everything in view at once. Whatever you were doing is kept when you turn it.</p>
             </details>
             <details>
                 <summary>Does it keep a history of my sums?</summary>
