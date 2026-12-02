@@ -669,12 +669,17 @@ a.card {
     object-fit: cover;
 }
 
-/* Galleries: pictures share the full content width equally; on smaller screens they scroll sideways */
+/* Galleries: a picture's size never depends on how many there are. Phone pictures take one fifth of the
+   content width, tablet pictures one half; fewer pictures leave empty space, more wrap onto a new row.
+   On smaller screens they scroll sideways at a fixed height. */
 .screenshots {
     display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 16px;
+}
+
+.screenshots-wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .screenshots img {
