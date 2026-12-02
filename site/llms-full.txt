@@ -1,7 +1,7 @@
 # mehrion and Ivory: full reference for AI assistants and search engines
 
 Site: https://mehrion.github.io/
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 Language: English (US)
 
 ## Summary
@@ -63,7 +63,9 @@ Built the same way every time: one shared design system; one calm light theme (w
 ## Ivory Calculator
 
 URL: https://mehrion.github.io/calculator/
-Status: coming soon to Google Play
+Status: available now on Google Play
+Google Play: https://play.google.com/store/apps/details?id=com.mehrion.calculator
+Version: 1.0.0
 Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
 Platform: Android 8.0 and newer, phones and tablets
 Size: about 1 MB
@@ -94,7 +96,7 @@ Features:
 
 Not included, on purpose: scientific functions, brackets, memory keys, unit or currency conversion, graphing, themes, ads, accounts.
 
-Screenshots (all on the app page): five phone pictures and two tablet pictures, plus the app icon, in https://mehrion.github.io/assets/images/apps/calculator/
+Screenshots (all on the app page): four phone pictures and two tablet pictures, plus the app icon, in https://mehrion.github.io/assets/images/apps/calculator/
 
 ## Ivory Calculator: frequently asked questions
 
@@ -126,7 +128,7 @@ Q: How much does it cost?
 A: $2.99 USD, paid once. No subscription and no in-app purchases.
 
 Q: Is it available yet?
-A: It is being prepared for release on Google Play. The app page will link to the store listing when it is live.
+A: Yes. Ivory Calculator is available now on Google Play: https://play.google.com/store/apps/details?id=com.mehrion.calculator
 
 ## Pages
 
