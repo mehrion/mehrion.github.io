@@ -25,7 +25,7 @@ const PRODUCT_NAMES = ['calculator'];
 // Wording that must not appear in visible text.
 const TECHNICAL_TERMS = [/\b\d+\s?(?:dp|sp)\b/i, /kotlin/i, /jetpack/i, /manifest/i, /package id/i, /internet permission/i, /\bAPI\b/, /open font license/i, /decimal arithmetic/i, /\bWCAG\b/, /TalkBack/i, /\bGradle\b/i];
 // The contact address may appear in exactly one place (owner rule).
-const EMAIL = 'arsalan.rex.cloud@gmail.com';
+const EMAIL = 'mehrionlabs@gmail.com';
 const EMAIL_PAGE = 'contact.html';
 // Who the apps are for is a quiet message (owner rule): never in a title, meta description, social text or h1.
 const AUDIENCE_WORDS = /\b(?:seniors?|older adults?|elderly|ADHD|deaf|hard[- ]of[- ]hearing|blind|low[- ]vision|disabled|disabilit\w*|detox)\b/i;
