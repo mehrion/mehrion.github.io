@@ -628,6 +628,34 @@ a.card {
     box-shadow: none;
 }
 
+.card-soon {
+    border-style: dashed;
+    border-color: var(--line-strong);
+    box-shadow: none;
+    cursor: default;
+}
+
+.card-soon:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.card-soon .app-card-icon {
+    opacity: 0.9;
+}
+
+.card-grid-apps {
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+    .card-grid-apps { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 960px) {
+    .card-grid-apps { grid-template-columns: repeat(3, 1fr); }
+}
+
 .card-placeholder .badge {
     align-self: center;
 }

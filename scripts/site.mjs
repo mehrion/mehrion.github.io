@@ -46,14 +46,21 @@ function walk(dir) {
 const pages = () => walk(SITE).filter((f) =>
     f.endsWith('.html') && !read(f).startsWith('google-site-verification: '));
 const urlPath = (file) => '/' + relative(SITE, file).replaceAll('\\', '/');
-// Public URL path: / for the home page, /calculator/ for calculator/index.html.
-const publicPath = (file) => urlPath(file).replace(/index\.html$/, '');
+// Public URL path, never ending in .html (owner rule): / for the home page, /calculator/ for
+// calculator/index.html and /apps for apps.html (GitHub Pages serves apps.html at /apps).
+const publicPath = (file) => urlPath(file).replace(/index\.html$/, '').replace(/\.html$/, '');
+// File behind a public URL path, or null: tries the exact file, then .html, then /index.html.
+function fileForUrl(rel) {
+    const base = join(SITE, rel);
+    const options = rel === '' || rel.endsWith('/') ? [join(base, 'index.html')] : [base, `${base}.html`, join(base, 'index.html')];
+    return options.find((f) => existsSync(f) && statSync(f).isFile()) ?? null;
+}
 
 function render(partialName, pagePath) {
     const html = read(join(ROOT, 'partials', `${partialName}.html`)).trimEnd();
     // Mark the link pointing at the current page.
     return html.replace(/<a ([^>]*?)href="([^"]+)"([^>]*?) data-nav>/g, (m, a, href, b) => {
-        const current = href === pagePath || href === pagePath.replace(/index\.html$/, '');
+        const current = href === pagePath || href === pagePath.replace(/index\.html$/, '').replace(/\.html$/, '');
         return `<a ${a}href="${href}"${b}${current ? ' aria-current="page"' : ''}>`;
     });
 }
@@ -93,6 +100,14 @@ function check() {
     }
     for (const req of REQUIRED_FILES) {
         if (!existsSync(join(SITE, req))) errors.push(`missing required file: ${req}`);
+    }
+
+    // Owner rule: clean URLs. A public page is /apps, never /apps.html (the 404 page is only ever served, never linked).
+    for (const file of walk(SITE)) {
+        if (!/\.(html|txt|xml)$/.test(file) || read(file).startsWith('google-site-verification: ')) continue;
+        for (const m of read(file).matchAll(/(?:https:\/\/mehrion\.github\.io)?\/[A-Za-z0-9_\/-]*[A-Za-z0-9_-]\.html\b/g)) {
+            if (!/\/404\.html$/.test(m[0])) errors.push(`${urlPath(file)}: URL ${m[0]} ends in .html: use the clean URL without it`);
+        }
     }
 
     for (const file of walk(SITE)) {
@@ -182,9 +197,8 @@ function check() {
             if (/^(https?:|mailto:|tel:|#|data:)/.test(ref)) continue;
             const clean = ref.split('#')[0].split('?')[0];
             if (!clean) continue;
-            let target = clean.startsWith('/') ? join(SITE, clean) : join(dirname(file), clean);
-            if (clean.endsWith('/')) target = join(target, 'index.html');
-            if (!existsSync(target)) errors.push(`${p}: broken reference ${ref}`);
+            const abs = clean.startsWith('/') ? clean : '/' + relative(SITE, resolve(dirname(file), clean)).replaceAll('\\', '/') + (clean.endsWith('/') ? '/' : '');
+            if (!fileForUrl(abs.slice(1))) errors.push(`${p}: broken reference ${ref}`);
         }
     }
 
@@ -214,9 +228,7 @@ function check() {
     if (existsSync(sitemapFile)) {
         for (const m of read(sitemapFile).matchAll(/<loc>([^<]+)<\/loc>/g)) {
             if (!m[1].startsWith(ORIGIN)) { errors.push(`sitemap.xml: ${m[1]} is not on ${ORIGIN}`); continue; }
-            const rel = m[1].slice(ORIGIN.length);
-            const target = join(SITE, rel.endsWith('/') ? `${rel}index.html` : rel);
-            if (!existsSync(target)) errors.push(`sitemap.xml: ${m[1]} does not exist`);
+            if (!fileForUrl(m[1].slice(ORIGIN.length + 1))) errors.push(`sitemap.xml: ${m[1]} does not exist`);
         }
     }
     const llms = existsSync(join(SITE, 'llms.txt')) ? read(join(SITE, 'llms.txt')) : '';
@@ -224,9 +236,7 @@ function check() {
     for (const name of ['llms.txt', 'llms-full.txt']) {
         const text = existsSync(join(SITE, name)) ? read(join(SITE, name)) : '';
         for (const m of text.matchAll(/\]\((https:\/\/mehrion\.github\.io[^)#\s]*)/g)) {
-            const rel = m[1].slice(ORIGIN.length);
-            const target = join(SITE, rel === '' || rel.endsWith('/') ? `${rel}index.html` : rel);
-            if (!existsSync(target)) errors.push(`${name}: link ${m[1]} does not exist`);
+            if (!fileForUrl(m[1].slice(ORIGIN.length + 1))) errors.push(`${name}: link ${m[1]} does not exist`);
         }
     }
 

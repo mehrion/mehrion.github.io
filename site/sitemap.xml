@@ -14,11 +14,11 @@
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet10-01-main-everyday-sum.webp</image:loc><image:title>Ivory Calculator with Speak beside past sums on a large Android tablet</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet10-02-main-percent-sum.webp</image:loc><image:title>Ivory Calculator percentages beside settings on a large Android tablet</image:title></image:image>
     </url>
-    <url><loc>https://mehrion.github.io/apps.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://mehrion.github.io/about.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-    <url><loc>https://mehrion.github.io/contact.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://mehrion.github.io/privacy-policy.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://mehrion.github.io/terms-of-service.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-    <url><loc>https://mehrion.github.io/delete-account.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-    <url><loc>https://mehrion.github.io/child-safety.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url><loc>https://mehrion.github.io/apps</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mehrion.github.io/about</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://mehrion.github.io/contact</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+    <url><loc>https://mehrion.github.io/privacy-policy</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+    <url><loc>https://mehrion.github.io/terms-of-service</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url><loc>https://mehrion.github.io/delete-account</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url><loc>https://mehrion.github.io/child-safety</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>

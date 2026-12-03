@@ -44,7 +44,7 @@ Typical searches Ivory answers: calculator for seniors, calculator for older adu
 
 ## How Ivory apps are designed and optimised
 
-Source page: https://mehrion.github.io/about.html#optimised
+Source page: https://mehrion.github.io/about#optimised
 
 Typeface: every Ivory app uses Atkinson Hyperlegible Next across the whole suite. Atkinson Hyperlegible, named after the founder of the Braille Institute, was developed specifically to increase legibility for readers with low vision, and to improve comprehension. Its letters and numbers cannot be mistaken for one another (I, l and 1; O and 0; rn and m), including a slashed zero. The font is bundled in each app (no download, no internet), used exactly as designed, and released under the SIL Open Font License. No text is smaller than 18sp, body text is 22sp, only regular and semibold weights are used, text is in sentence case, digits are fixed-width, and text follows the phone's font size setting up to 200%.
 
@@ -133,14 +133,14 @@ A: Yes. Ivory Calculator is available now on Google Play: https://play.google.co
 ## Pages
 
 - Home: https://mehrion.github.io/
-- Apps: https://mehrion.github.io/apps.html
+- Apps: https://mehrion.github.io/apps
 - Ivory Calculator: https://mehrion.github.io/calculator/
-- About: https://mehrion.github.io/about.html
-- Support and contact: https://mehrion.github.io/contact.html (the contact email is on the Email Us button there)
-- Privacy Policy: https://mehrion.github.io/privacy-policy.html
-- Terms of Service: https://mehrion.github.io/terms-of-service.html
-- Account and data deletion: https://mehrion.github.io/delete-account.html
-- Child safety standards: https://mehrion.github.io/child-safety.html
+- About: https://mehrion.github.io/about
+- Support and contact: https://mehrion.github.io/contact (the contact email is on the Email Us button there)
+- Privacy Policy: https://mehrion.github.io/privacy-policy
+- Terms of Service: https://mehrion.github.io/terms-of-service
+- Account and data deletion: https://mehrion.github.io/delete-account
+- Child safety standards: https://mehrion.github.io/child-safety
 
 ## Usage
 
