@@ -669,17 +669,25 @@ a.card {
     object-fit: cover;
 }
 
-/* Galleries: a picture's size never depends on how many there are. Phone pictures take one fifth of the
-   content width, tablet pictures one half; fewer pictures leave empty space, more wrap onto a new row.
-   On smaller screens they scroll sideways at a fixed height. */
+/* Galleries are one row that scrolls sideways. A picture's size never depends on how many there are:
+   on desktop exactly 5 phone pictures or 2 tablet pictures are visible at a time (one fifth / one half of
+   the content width); any further pictures wait off to the right and are reached by scrolling. */
 .screenshots {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    display: flex;
     gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding-bottom: 12px;
 }
 
-.screenshots-wide {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+.screenshots figure {
+    margin: 0;
+    flex: 0 0 calc((100% - 64px) / 5);
+    scroll-snap-align: start;
+}
+
+.screenshots-wide figure {
+    flex-basis: calc((100% - 16px) / 2);
 }
 
 .screenshots img {
@@ -762,18 +770,9 @@ a.card {
     font-size: 0.85rem;
 }
 
-.screenshots figure {
-    margin: 0;
-}
-
 @media (max-width: 992px) {
-    .screenshots {
-        display: flex;
-        overflow-x: auto;
-        padding-bottom: 10px;
-    }
-
-    .screenshots figure { flex: 0 0 auto; }
+    .screenshots figure,
+    .screenshots-wide figure { flex: 0 0 auto; }
     .screenshots img { width: auto; height: 420px; }
     .screenshots-wide img { width: min(520px, 82vw); height: auto; }
 }

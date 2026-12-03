@@ -168,7 +168,10 @@ function check() {
             const boxes = (features.match(/<div class="card">/g) || []).length;
             if (boxes !== 6) errors.push(`${p}: "What it does." must have exactly 6 boxes (found ${boxes})`);
             if (/Policies &amp; support/.test(html)) errors.push(`${p}: product pages must not have a "Policies & support." section`);
-            if (/tablet-10|10-inch/.test(html)) errors.push(`${p}: 10-inch tablet pictures are not used`);
+            // The tablet gallery holds the 7-inch pictures first, then the 10-inch ones (alphabetical: tablet-NN, tablet10-NN).
+            const tabletSection = /<h3 class="gallery-title">On a tablet<\/h3>([\s\S]*?)<\/section>/.exec(html)?.[1] ?? '';
+            const tabletFiles = [...tabletSection.matchAll(/<img src="[^"]*\/(tablet[^"/]+\.webp)"/g)].map((m) => m[1]);
+            if (tabletFiles.join('|') !== [...tabletFiles].sort().join('|')) errors.push(`${p}: tablet pictures must be in alphabetical order (7-inch first, then 10-inch); found ${tabletFiles.join(', ')}`);
             // Owner rule: no visible text after images (no captions under screenshots).
             if (/<figcaption/.test(html)) errors.push(`${p}: no visible text after images: remove <figcaption>`);
         }

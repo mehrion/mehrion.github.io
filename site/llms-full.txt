@@ -65,7 +65,7 @@ Built the same way every time: one shared design system; one calm light theme (w
 URL: https://mehrion.github.io/calculator/
 Status: available now on Google Play
 Google Play: https://play.google.com/store/apps/details?id=com.mehrion.calculator
-Version: 1.0.0
+Version: 2.0.0
 Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
 Platform: Android 8.0 and newer, phones and tablets
 Size: about 1 MB
@@ -96,7 +96,7 @@ Features:
 
 Not included, on purpose: scientific functions, brackets, memory keys, unit or currency conversion, graphing, themes, ads, accounts.
 
-Screenshots (all on the app page): five phone pictures and two tablet pictures, plus the app icon, in https://mehrion.github.io/assets/images/apps/calculator/
+Screenshots (all on the app page): five phone pictures and four tablet pictures (two for 7-inch and two for 10-inch tablets), plus the app icon, in https://mehrion.github.io/assets/images/apps/calculator/
 
 ## Ivory Calculator: frequently asked questions
 
