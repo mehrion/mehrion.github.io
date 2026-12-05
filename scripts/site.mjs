@@ -15,13 +15,14 @@ const ORIGIN = 'https://mehrion.github.io';
 const REQUIRED_PAGES = [
     'index.html', 'privacy-policy.html', 'terms-of-service.html',
     'delete-account.html', 'child-safety.html', 'contact.html', 'about.html', 'apps.html', '404.html',
-    'calculator/index.html',
+    'calculator/index.html', 'notes/index.html',
 ];
 const REQUIRED_FILES = ['robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png'];
 const NOT_IN_SITEMAP = ['404.html'];
 // Pages that must stay general: they never mention one specific product (add each new product's name).
 const GENERAL_PAGES = ['about.html', 'privacy-policy.html', 'terms-of-service.html', 'delete-account.html', 'child-safety.html'];
-const PRODUCT_NAMES = ['calculator'];
+// Notes is matched as "ivory notes" because "notes" alone is an ordinary word.
+const PRODUCT_NAMES = ['calculator', 'ivory notes'];
 // Wording that must not appear in visible text.
 const TECHNICAL_TERMS = [/\b\d+\s?(?:dp|sp)\b/i, /kotlin/i, /jetpack/i, /manifest/i, /package id/i, /internet permission/i, /\bAPI\b/, /open font license/i, /decimal arithmetic/i, /\bWCAG\b/, /TalkBack/i, /\bGradle\b/i];
 // The contact address may appear in exactly one place (owner rule).

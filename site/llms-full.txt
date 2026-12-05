@@ -1,7 +1,7 @@
 # mehrion and Ivory: full reference for AI assistants and search engines
 
 Site: https://mehrion.github.io/
-Last updated: 2026-12-03
+Last updated: 2026-12-05
 Language: English (US)
 
 ## Summary
@@ -130,11 +130,84 @@ A: $2.99 USD, paid once. No subscription and no in-app purchases.
 Q: Is it available yet?
 A: Yes. Ivory Calculator is available now on Google Play: https://play.google.com/store/apps/details?id=com.mehrion.calculator
 
+## Ivory Notes
+
+URL: https://mehrion.github.io/notes/
+Status: coming soon to Google Play (not released yet)
+Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
+Platform: Android 8.0 and newer, phones and tablets
+Permissions: none (no internet permission)
+Category: Productivity, Notes
+Package ID: com.mehrion.notes
+Developer: mehrion
+
+What it is: a notebook for the little things worth keeping, such as a phone number, a recipe, the car park level, a gift idea or things to tell the family.
+
+Features:
+- Saves every change as you type and shows a Saved sign, so there is no Save button to remember.
+- An optional Title box and one big writing box, like a page in a paper notebook; a note with no title is listed by its first line.
+- Every note shows when it was last changed, always with the time.
+- Important: up to five notes stay at the top of the list, marked with a star.
+- Search notes is always there and finds every word typed, in titles and in the words of notes, in any order.
+- Deleting asks first (the safe choice is on top), then Undo, then Recently deleted keeps the note for 30 days with a Restore button; Empty Recently deleted asks first.
+- Read aloud speaks the title and the words in the phone's own voice; the button becomes Stop while it speaks.
+- Send hands the note to the phone's own share screen, for a message, WhatsApp or email.
+- Five text sizes for the words of notes, set once in Settings, plus text that follows the phone's font size up to 200%.
+- Three settings only: sound, vibration and text size.
+- Works with the sound off: every tap is shown on screen and can be felt as a gentle vibration; the soft click is optional.
+- Calm and distraction-free: no notifications, no reminders, no badges, no ads, nothing flashing, no streaks or rewards.
+- Every button has a clear label for TalkBack; a note can be read aloud; nothing relies on colour alone.
+- Works upright and held sideways, on phones and tablets.
+- Notes stay on the phone and are never backed up or copied anywhere else by the app, so they do not move to a new phone by themselves.
+
+Not included, on purpose: formatting, drawing, labels and colours, folders, checklists, locked notes, printing, backup or sync, ads, accounts.
+
+Screenshots (all on the app page): five phone pictures and four tablet pictures (two for 7-inch and two for 10-inch tablets), plus the app icon, in https://mehrion.github.io/assets/images/apps/notes/
+
+## Ivory Notes: frequently asked questions
+
+Q: Does Ivory Notes need the internet?
+A: No. The app never connects to the internet, so it works fully offline, including in airplane mode.
+
+Q: Does Ivory Notes have ads, an account or tracking?
+A: No. There are no ads, no account or sign-in, no analytics and no tracking. The app asks for no permissions and collects no data. Your notes stay on your phone.
+
+Q: Is Ivory Notes a good notes app for seniors and older adults?
+A: Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The text is clear, there are five sizes for the words of your notes, the buttons are large and well spaced and stay in the same place, saving happens by itself, and there are only three settings.
+
+Q: Can I set it up on a parent's or grandparent's phone?
+A: Yes. There are only three settings, sound, vibration and text size, so setting it up for a parent, grandparent or elderly relative takes a moment. Choose them once and it is ready.
+
+Q: Is Ivory Notes a good notes app for people with ADHD or anyone who is easily distracted?
+A: It was built to be calm. It does one job, the layout is the same every time, and nothing asks for your attention: no notifications, no reminders, no badges, no ads, no streaks or rewards, and nothing flashing. You can put it down the moment the note is written. It is not a medical product and makes no health claims.
+
+Q: Does Ivory Notes work for deaf and hard-of-hearing people, or with the sound off?
+A: Yes. Nothing depends on sound. Every tap shows on the screen and can be felt as a gentle vibration, and the soft click is optional, so it works just as well with the sound off or the phone on silent.
+
+Q: Can blind and low-vision people use Ivory Notes?
+A: It is designed to be. Each tap can be felt as a gentle vibration, every button has a clear label for your phone's screen reader, and a note can be read aloud in your phone's own voice. The text uses Atkinson Hyperlegible Next, a typeface made for low-vision readers, there are five sizes for your notes, and the text also follows your phone's font size setting.
+
+Q: Is Ivory Notes a good app for a digital detox?
+A: Yes, if you want technology that stays out of the way. It works fully offline, with no account, no ads, no tracking, no feed, no streaks and no reminders to come back. You open it, write and close it.
+
+Q: Can I get back a note I deleted?
+A: Yes. Deleting always asks first, with Keep note as the safe choice on top. Right afterwards you can tap Undo. After that the note waits in Recently deleted for 30 days, where Restore brings it back. Only Empty Recently deleted removes notes for good straight away, and it asks first too.
+
+Q: Are my notes backed up, and do they move to a new phone?
+A: No. Your notes stay only on the phone where you wrote them. The app never copies them anywhere, so they do not move to a new phone by themselves. To keep a note somewhere else, use Send to share its words, for example in a message or an email.
+
+Q: How much does Ivory Notes cost?
+A: The price is 2.99 US dollars, paid once. There is no subscription, no in-app purchase and no advertising. Local prices and taxes vary by country.
+
+Q: Is Ivory Notes available yet?
+A: Not yet. Ivory Notes is being prepared for release on Google Play. Check this page again soon.
+
 ## Pages
 
 - Home: https://mehrion.github.io/
 - Apps: https://mehrion.github.io/apps
 - Ivory Calculator: https://mehrion.github.io/calculator/
+- Ivory Notes: https://mehrion.github.io/notes/
 - About: https://mehrion.github.io/about
 - Support and contact: https://mehrion.github.io/contact (the contact email is on the Email Us button there)
 - Privacy Policy: https://mehrion.github.io/privacy-policy

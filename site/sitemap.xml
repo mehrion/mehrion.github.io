@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-    <url><loc>https://mehrion.github.io/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+    <url><loc>https://mehrion.github.io/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
     <url>
-        <loc>https://mehrion.github.io/calculator/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+        <loc>https://mehrion.github.io/calculator/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/icon-512.png</image:loc><image:title>Ivory Calculator app icon</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-01-main-everyday-sum.webp</image:loc><image:title>Ivory Calculator showing 1,250 + 380 = 1,630</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-02-past-sums-three-sums.webp</image:loc><image:title>Ivory Calculator past sums, like a till receipt</image:title></image:image>
@@ -14,11 +14,24 @@
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet10-01-main-everyday-sum.webp</image:loc><image:title>Ivory Calculator with Speak beside past sums on a large Android tablet</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet10-02-main-percent-sum.webp</image:loc><image:title>Ivory Calculator percentages beside settings on a large Android tablet</image:title></image:image>
     </url>
-    <url><loc>https://mehrion.github.io/apps</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://mehrion.github.io/about</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-    <url><loc>https://mehrion.github.io/contact</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://mehrion.github.io/privacy-policy</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://mehrion.github.io/terms-of-service</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-    <url><loc>https://mehrion.github.io/delete-account</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-    <url><loc>https://mehrion.github.io/child-safety</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url>
+        <loc>https://mehrion.github.io/notes/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/icon-512.png</image:loc><image:title>Ivory Notes app icon</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/phone-01-list-everyday-notes.webp</image:loc><image:title>Ivory Notes list of notes with Important notes at the top</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/phone-02-note-shopping-list.webp</image:loc><image:title>Ivory Notes writing a Shopping note, saved as you type</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/phone-03-note-appointment.webp</image:loc><image:title>Ivory Notes appointment note with Read aloud and Send</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/phone-04-recently-deleted-two-notes.webp</image:loc><image:title>Ivory Notes Recently deleted with Restore buttons</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/phone-05-settings-larger-text.webp</image:loc><image:title>Ivory Notes settings with a text size choice</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/tablet-01-list-everyday-notes.webp</image:loc><image:title>Ivory Notes held sideways on an Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/tablet-02-note-shopping-list.webp</image:loc><image:title>Ivory Notes Shopping note and Recently deleted on two Android tablets</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/tablet10-01-list-everyday-notes.webp</image:loc><image:title>Ivory Notes list and a note on a large Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/tablet10-02-note-appointment.webp</image:loc><image:title>Ivory Notes appointment note and Recently deleted on a large Android tablet</image:title></image:image>
+    </url>
+    <url><loc>https://mehrion.github.io/apps</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mehrion.github.io/about</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://mehrion.github.io/contact</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+    <url><loc>https://mehrion.github.io/privacy-policy</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+    <url><loc>https://mehrion.github.io/terms-of-service</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url><loc>https://mehrion.github.io/delete-account</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url><loc>https://mehrion.github.io/child-safety</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>
