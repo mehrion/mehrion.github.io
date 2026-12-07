@@ -1,7 +1,7 @@
 # mehrion and Ivory: full reference for AI assistants and search engines
 
 Site: https://mehrion.github.io/
-Last updated: 2026-12-05
+Last updated: 2026-12-08
 Language: English (US)
 
 ## Summary
@@ -65,7 +65,7 @@ Built the same way every time: one shared design system; one calm light theme (w
 URL: https://mehrion.github.io/calculator/
 Status: available now on Google Play
 Google Play: https://play.google.com/store/apps/details?id=com.mehrion.calculator
-Version: 2.0.0
+Version: 2.3.0
 Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
 Platform: Android 8.0 and newer, phones and tablets
 Size: about 1 MB
@@ -82,7 +82,7 @@ Features:
 - Shop-style percentages: 200 - 10% = 180, 200 + 15% = 230, 200 x 10% = 20, 200 / 10% = 2,000. The display explains the result, for example "10% of 200 = 20".
 - Past sums: the last 20 calculations like a till receipt; tap one to use its answer again. Kept on the phone only and can be cleared after a confirmation.
 - Copy result button, which turns green and says "Copied".
-- Optional read aloud: a Speak button reads the answer out loud.
+- Optional read aloud: a Read aloud button reads the answer out loud.
 - Exact decimal arithmetic: 0.1 + 0.2 = 0.3. Answers have at most 15 digits and 12 decimals.
 - Numbers shown in the phone's own format (1,250.50 or 1.250,50).
 - Plain messages instead of error codes, for example "Can't divide by zero."
@@ -90,7 +90,7 @@ Features:
 - Three settings only: key press sound, vibration and read aloud.
 - Works with the sound off: every key press is shown on screen and can be felt as a gentle vibration; the key click is optional.
 - Calm and distraction-free: no notifications, no badges, no ads, nothing flashing, no streaks or rewards, no reminders to come back.
-- Every key has a clear label for TalkBack; the optional Speak button reads the answer aloud; nothing relies on colour alone.
+- Every key has a clear label for TalkBack; the optional Read aloud button reads the answer aloud; nothing relies on colour alone.
 - Works upright and held sideways, on phones and tablets (held sideways, the sum is on the left and the keys on the right).
 - Text follows the phone's font size setting, up to 200%.
 
@@ -107,7 +107,7 @@ Q: Does Ivory Calculator have ads, an account or tracking?
 A: No. No ads, no account or sign-in, no analytics, no tracking, and it collects no data.
 
 Q: Is Ivory Calculator a good calculator for seniors and older adults?
-A: Yes. It was designed with seniors and older adults in mind and is just as easy for everyone else: large well-spaced keys, clear type that follows the phone's font size, the whole sum on screen, an optional Speak button, and only three settings.
+A: Yes. It was designed with seniors and older adults in mind and is just as easy for everyone else: large well-spaced keys, clear type that follows the phone's font size, the whole sum on screen, an optional Read aloud button, and only three settings.
 
 Q: Can I set it up on a parent's or grandparent's phone?
 A: Yes. There are only three settings, so it takes a moment.
@@ -119,7 +119,7 @@ Q: Does Ivory Calculator work for deaf and hard-of-hearing people, or with the s
 A: Yes. Nothing depends on sound. Every key press shows on screen and can be felt as a gentle vibration, and the key click is optional.
 
 Q: Can blind and low-vision people use Ivory Calculator?
-A: It is designed to be. Each key press can be felt as a gentle vibration, every key has a clear TalkBack label, the optional Speak button reads the answer aloud, nothing relies on colour alone, and the typeface (Atkinson Hyperlegible Next) was made for low-vision readers.
+A: It is designed to be. Each key press can be felt as a gentle vibration, every key has a clear TalkBack label, the optional Read aloud button reads the answer aloud, nothing relies on colour alone, and the typeface (Atkinson Hyperlegible Next) was made for low-vision readers.
 
 Q: Is Ivory Calculator a good app for a digital detox?
 A: Yes, if you want technology that stays out of the way: fully offline, no account, no ads, no tracking, no feed, no streaks and no reminders to come back. Open it, do the sum, close it.
@@ -150,10 +150,10 @@ Features:
 - Important: up to five notes stay at the top of the list, marked with a star.
 - Search notes is always there and finds every word typed, in titles and in the words of notes, in any order.
 - Deleting asks first (the safe choice is on top), then Undo, then Recently deleted keeps the note for 30 days with a Restore button; Empty Recently deleted asks first.
-- Read aloud speaks the title and the words in the phone's own voice; the button becomes Stop while it speaks.
+- Read aloud (off until switched on in Settings, as in every Ivory app) speaks the title and the words in the phone's own voice; the button becomes Stop while it speaks.
 - Send hands the note to the phone's own share screen, for a message, WhatsApp or email.
 - Five text sizes for the words of notes, set once in Settings, plus text that follows the phone's font size up to 200%.
-- Three settings only: sound, vibration and text size.
+- Four settings only: sound, vibration, read aloud and text size.
 - Works with the sound off: every tap is shown on screen and can be felt as a gentle vibration; the soft click is optional.
 - Calm and distraction-free: no notifications, no reminders, no badges, no ads, nothing flashing, no streaks or rewards.
 - Every button has a clear label for TalkBack; a note can be read aloud; nothing relies on colour alone.
@@ -173,10 +173,10 @@ Q: Does Ivory Notes have ads, an account or tracking?
 A: No. There are no ads, no account or sign-in, no analytics and no tracking. The app asks for no permissions and collects no data. Your notes stay on your phone.
 
 Q: Is Ivory Notes a good notes app for seniors and older adults?
-A: Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The text is clear, there are five sizes for the words of your notes, the buttons are large and well spaced and stay in the same place, saving happens by itself, and there are only three settings.
+A: Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The text is clear, there are five sizes for the words of your notes, the buttons are large and well spaced and stay in the same place, saving happens by itself, and there are only four settings.
 
 Q: Can I set it up on a parent's or grandparent's phone?
-A: Yes. There are only three settings, sound, vibration and text size, so setting it up for a parent, grandparent or elderly relative takes a moment. Choose them once and it is ready.
+A: Yes. There are only four settings, sound, vibration, read aloud and text size, so setting it up for a parent, grandparent or elderly relative takes a moment. Choose them once and it is ready.
 
 Q: Is Ivory Notes a good notes app for people with ADHD or anyone who is easily distracted?
 A: It was built to be calm. It does one job, the layout is the same every time, and nothing asks for your attention: no notifications, no reminders, no badges, no ads, no streaks or rewards, and nothing flashing. You can put it down the moment the note is written. It is not a medical product and makes no health claims.
@@ -202,12 +202,232 @@ A: The price is 2.99 US dollars, paid once. There is no subscription, no in-app 
 Q: Is Ivory Notes available yet?
 A: Not yet. Ivory Notes is being prepared for release on Google Play. Check this page again soon.
 
+## Ivory Checklist
+
+URL: https://mehrion.github.io/checklist/
+Status: coming soon to Google Play (not released yet)
+Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
+Platform: Android 8.0 and newer, phones and tablets
+Permissions: none (no internet permission)
+Category: Productivity, Lists
+Package ID: com.mehrion.checklist
+Developer: mehrion
+
+What it is: a checklist for the lists you use every day, such as the shopping, things to pack, today's jobs or questions to ask at an appointment.
+
+Features:
+- Up to seven lists, each showing what is left in words (for example "4 left, 2 done") and when it was last changed; the list opened last opens again when the app starts.
+- Tap anywhere on a line to tick or untick it; ticked items move to a Done section and are marked with a tick, never only struck through.
+- Saves every change at once and shows a Saved sign, so there is no Save button to remember.
+- Add item box with Add; the same thing is not added twice (a done item is put back on the list instead).
+- Up to two suggestions while typing, from what was typed before on any list; one tap adds one.
+- Untick all puts every done item back for a list used every week, with Undo.
+- Clear done asks first, then moves the done items to Recently deleted, with Undo.
+- Delete list asks first (the safe choice is on top), then Undo, then Recently deleted keeps lists and single items for 30 days with a Restore button; Empty Recently deleted asks first.
+- Read aloud (off until switched on in Settings) speaks the list's name and what is left in the phone's own voice; the button becomes Stop while it speaks.
+- Send list hands the name, what is left and what is done to the phone's own share screen, for a message or email.
+- Three settings only: sound, vibration and read aloud.
+- Works with the sound off: every tap is shown on screen and can be felt as a gentle vibration; the soft click is optional.
+- Calm and distraction-free: no notifications, no reminders, no badges, no ads, nothing flashing, no streaks or rewards.
+- Every button has a clear label for TalkBack; a list can be read aloud; nothing relies on colour alone; text follows the phone's font size up to 200%.
+- Works upright and held sideways, on phones and tablets.
+- Lists stay on the phone and are never backed up or copied anywhere else by the app, so they do not move to a new phone by themselves.
+
+Not included, on purpose: due dates and reminders, sub-items, sharing or editing together in real time, categories by aisle, swipe-to-delete, dragging, backup or sync, ads, accounts.
+
+Screenshots (all on the app page): five phone pictures and four tablet pictures (two for 7-inch and two for 10-inch tablets), plus the app icon, in https://mehrion.github.io/assets/images/apps/checklist/
+
+## Ivory Checklist: frequently asked questions
+
+Q: Does Ivory Checklist need the internet?
+A: No. The app never connects to the internet, so it works fully offline, including in airplane mode.
+
+Q: Does Ivory Checklist have ads, an account or tracking?
+A: No. There are no ads, no account or sign-in, no analytics and no tracking. The app asks for no permissions and collects no data. Your lists stay on your phone.
+
+Q: Is Ivory Checklist a good checklist app for seniors and older adults?
+A: Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. The text is clear, every item is a full-width line with a large tick box, the buttons are large and well spaced and stay in the same place, saving happens by itself, and there are only three settings.
+
+Q: Can I set it up on a parent's or grandparent's phone?
+A: Yes. There are only three settings, sound, vibration and read aloud, so setting it up for a parent, grandparent or elderly relative takes a moment. You can make the weekly shopping list for them once, and they tick it off in the shop.
+
+Q: Is Ivory Checklist a good app for people with ADHD or anyone who is easily distracted?
+A: It was built to be calm. It does one job, the layout is the same every time, and nothing asks for your attention: no notifications, no reminders, no badges, no ads, no streaks or rewards, and nothing flashing. You can put it down the moment the list is ticked. It is not a medical product and makes no health claims.
+
+Q: Does Ivory Checklist work for deaf and hard-of-hearing people, or with the sound off?
+A: Yes. Nothing depends on sound. Every tap shows on the screen and can be felt as a gentle vibration, and the soft click is optional, so it works just as well with the sound off or the phone on silent.
+
+Q: Can blind and low-vision people use Ivory Checklist?
+A: It is designed to be. Each tap can be felt as a gentle vibration, every button has a clear label for your phone's screen reader, and a list can be read aloud in your phone's own voice. The text uses Atkinson Hyperlegible Next, a typeface made for low-vision readers, and it also follows your phone's font size setting.
+
+Q: Is Ivory Checklist a good app for a digital detox?
+A: Yes, if you want technology that stays out of the way. It works fully offline, with no account, no ads, no tracking, no feed, no streaks and no reminders to come back. You open it, tick things off and close it.
+
+Q: What are the suggestions?
+A: While you type, Ivory Checklist offers up to two words you have typed before on any of your lists, for example Milk when you type Mi. One tap adds it. It is plain matching from your own history on the phone, and it never suggests something already waiting on the list.
+
+Q: Can I get back a list or item I deleted?
+A: Yes. Deleting a list always asks first, with Keep list as the safe choice on top, and then you can tap Undo. After that, deleted lists and items wait in Recently deleted for 30 days, where Restore brings them back. Only Empty Recently deleted removes them for good straight away, and it asks first too.
+
+Q: Are my lists backed up, and do they move to a new phone?
+A: No. Your lists stay only on the phone where you made them. The app never copies them anywhere, so they do not move to a new phone by themselves. To keep a list somewhere else, use Send list to share its words, for example in a message or an email.
+
+Q: How much does Ivory Checklist cost?
+A: The price is 2.99 US dollars, paid once. There is no subscription, no in-app purchase and no advertising. Local prices and taxes vary by country.
+
+## Ivory Magnifier
+
+URL: https://mehrion.github.io/magnifier/
+Status: coming soon to Google Play (not released yet)
+Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
+Platform: Android 8.0 and newer, phones and tablets with a camera
+Permissions: camera only (asked first thing, in plain words, used only while the app is on screen); no internet permission
+Category: Tools, Magnifier
+Package ID: com.mehrion.magnifier
+Developer: mehrion
+
+What it is: a magnifying glass for the things that are hard to read, such as a medicine label or expiry date, a bill, a restaurant menu, a price tag or the instructions on a packet.
+
+Features:
+- Opens straight onto the live camera picture at twice the size, or at two, four or eight times as chosen in Settings.
+- Bigger and Smaller step from the actual size up to ten times; the camera keeps itself in focus, so there is nothing to adjust.
+- Turn on light for dim rooms, and a message over the picture when it is too dark to see.
+- Hold picture stills the picture so the phone can be brought closer; Left, Right, Up and Down move around it, and Live again goes back to the camera.
+- Reading colours in Settings: normal, black on white, white on black or yellow on black, each with a sample; they change only the picture.
+- Keep picture saves a held picture to the phone's photos, in an album called Magnifier (Android 10 and newer); nothing is kept unless the person taps it.
+- The screen stays on while the app is open.
+- Four settings only: sound, vibration, reading colours and the size it opens at.
+- Works with the sound off: every tap is shown on screen and can be felt as a gentle vibration; the soft click is optional.
+- Calm and distraction-free: no notifications, no badges, no ads, nothing flashing, no streaks or rewards.
+- Every button has a clear label for TalkBack; the app does not read printed words aloud.
+- Works upright and held sideways, on phones and tablets.
+- The picture is shown on the screen only and never sent anywhere; the app has no Send button. Settings stay on the phone and are never backed up or copied anywhere else by the app, so they do not move to a new phone by themselves.
+
+Not included, on purpose: reading text aloud or text recognition, video, filters for fun, pinch and drag, a mirror (front camera) mode, any cloud, sharing or backup from inside the app, ads, accounts.
+
+Screenshots (all on the app page): five phone pictures and four tablet pictures (two for 7-inch and two for 10-inch tablets), plus the app icon, in https://mehrion.github.io/assets/images/apps/magnifier/
+
+## Ivory Magnifier: frequently asked questions
+
+Q: Does Ivory Magnifier need the internet?
+A: No. The app never connects to the internet, so it works fully offline, including in airplane mode.
+
+Q: Does Ivory Magnifier have ads, an account or tracking?
+A: No. There are no ads, no account or sign-in, no analytics and no tracking. The only permission the app asks for is the camera, and it collects no data. Nothing is sent anywhere.
+
+Q: Why does it ask for the camera, and what happens to the picture?
+A: The camera is how it shows things bigger, so it is the one thing the app asks for. It asks first thing, in plain words, before your phone's own question, and it uses the camera only while the app is on screen. The picture is shown on the screen and is not stored or sent. A picture is saved only if you hold it and tap Keep picture, and then only to your phone's photos. If you say no, the app explains that the camera is turned off for it and offers an Open settings button, so you can allow it later.
+
+Q: Is Ivory Magnifier a good magnifier app for seniors and older adults?
+A: Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. It opens straight onto the picture, the buttons are large, clearly labelled and stay in the same place, there is no pinching or dragging, and there are only four settings.
+
+Q: Is Ivory Magnifier a good app for people with ADHD or anyone who is easily distracted?
+A: It was built to be calm. It does one job, the layout is the same every time, and nothing asks for your attention: no notifications, no badges, no ads, no streaks or rewards, and nothing flashing. You can put it down the moment you have read what you needed. It is not a medical product and makes no health claims.
+
+Q: Does Ivory Magnifier work for deaf and hard-of-hearing people, or with the sound off?
+A: Yes. Nothing depends on sound. Every tap shows on the screen and can be felt as a gentle vibration, and the soft click is optional, so it works just as well with the sound off or the phone on silent.
+
+Q: Can blind and low-vision people use Ivory Magnifier?
+A: A magnifier is a visual tool, so it suits people who can still see the screen but find small print hard to read. The buttons are large, with strong contrast, each tap can be felt as a gentle vibration, and every button has a clear label for your phone's screen reader. The text uses Atkinson Hyperlegible Next, a typeface made for low-vision readers, and it follows your phone's font size setting. The app does not read printed words aloud, so it is not a replacement for a reading app.
+
+Q: Is Ivory Magnifier a good app for a digital detox?
+A: Yes, if you want technology that stays out of the way. It works fully offline, with no account, no ads, no tracking, no feed, no streaks and no reminders to come back. You open it, read and close it.
+
+Q: What does Hold picture do?
+A: It stops the picture, so you can bring the phone closer to your eyes and look at it calmly. While it is held, Bigger and Smaller change the size, and Left, Right, Up and Down move around the picture. Live again goes back to the camera. A held picture is never saved unless you tap Keep picture.
+
+Q: Is anything backed up, and does it move to a new phone?
+A: No. The app never copies anything off your phone, so its four settings do not move to a new phone by themselves. A picture you chose to keep is an ordinary photo in your phone's photos, and the app does nothing else with it.
+
+Q: How much does Ivory Magnifier cost?
+A: The price is 2.99 US dollars, paid once. There is no subscription, no in-app purchase and no advertising. Local prices and taxes vary by country.
+
+Q: Is Ivory Magnifier available yet?
+A: Not yet. Ivory Magnifier is being prepared for release on Google Play. Check this page again soon.
+
+## Ivory Voice Recorder
+
+URL: https://mehrion.github.io/recorder/
+Status: coming soon to Google Play (not released yet)
+Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
+Platform: Android 8.0 and newer, phones and tablets
+Permissions: microphone (to record, asked at first start); notifications on Android 13 and newer (only for the Recording notice, optional); a microphone foreground service so a recording continues with the screen off; no internet permission, no storage permission
+Category: Music & audio, Voice recorder
+Package ID: com.mehrion.recorder
+Developer: mehrion
+
+What it is: a voice recorder for the things worth keeping in your own voice, such as where the spare key is, a recipe, a song, or the stories and memories you want your grandchildren to hear.
+
+Features:
+- One big Record button, with Pause, Continue and Stop and save.
+- The time is shown in words and a bar moves when the microphone hears you, so you can see it is listening.
+- Saved as it goes, so nothing is lost if the phone turns off; a recording cut off is saved at the next start.
+- Recording carries on with the screen off or while another app is open, with a Recording notice showing until you tap Stop and save.
+- Every recording is named with the day and time it was made and shows how long it is; a Title box lets you type a name of your own, saved as you type with a Saved sign.
+- Play back slower (0.75x) or faster (1.25x), with Back 10 seconds and Forward 10 seconds; how loud it is comes from the phone's own volume buttons.
+- Send hands one recording to the phone's own share screen, for a message, WhatsApp or email.
+- Deleting asks first (the safe choice is on top), then Undo, then Recently deleted keeps the recording for 30 days with a Restore button; Empty Recently deleted asks first.
+- Tells you when the phone is running out of room for recordings, and stops by itself, saved, when the phone is full.
+- Pauses by itself when a phone call comes in and does not continue until you tap Continue.
+- Recording quality: Normal (clear for voices) or High (better for music, uses twice the room).
+- Three settings only: sound, vibration and recording quality.
+- Every tap is shown on screen and can be felt as a gentle vibration; the soft click is optional. Playing a recording back needs sound.
+- Calm and distraction-free: no badges, no ads, nothing flashing, no streaks or rewards; the only notification is the Recording notice.
+- Every button has a clear label for TalkBack; the recording bar reports Quiet, Hearing you or Loud.
+- Works upright and held sideways, on phones and tablets.
+- Recordings stay on the phone and are never backed up or copied anywhere else by the app, so they do not move to a new phone by themselves.
+
+Not included, on purpose: editing or trimming, effects, transcription, recording phone calls, a shared Recordings folder, read aloud, a speed slider, cloud, backup or sync, ads, accounts.
+
+Screenshots (all on the app page): five phone pictures and four tablet pictures (two for 7-inch and two for 10-inch tablets), plus the app icon, in https://mehrion.github.io/assets/images/apps/recorder/
+
+## Ivory Voice Recorder: frequently asked questions
+
+Q: Does Ivory Voice Recorder need the internet?
+A: No. The app never connects to the internet, so it works fully offline, including in airplane mode.
+
+Q: Does Ivory Voice Recorder have ads, an account or tracking?
+A: No. There are no ads, no account or sign-in, no analytics and no tracking, and the app collects no data. It does ask for the microphone, so that it can record, and on newer phones for notifications, only to show that it is recording. Your recordings stay on your phone.
+
+Q: What does Ivory Voice Recorder ask for, and why?
+A: It asks to use the microphone, because it cannot record without it. It explains why on its own screen first, the first time it opens, and the microphone is used only after you tap Record. A recording carries on while the screen is off or another app is open, and a small Recording notice shows the whole time so you can see it is still listening; on newer phones the app asks to show that notice, and if you say no it still records. It does not ask for the internet, your contacts, your location or your photos. Nothing leaves your phone unless you tap Send.
+
+Q: Is Ivory Voice Recorder a good voice recorder for seniors and older adults?
+A: Yes. It was designed with seniors and older adults in mind, and it is just as easy for everyone else. There is one big Record button, the time is written in words, the buttons are large and well spaced and stay in the same place, saving happens by itself, and there are only three settings.
+
+Q: Can I set it up on a parent's or grandparent's phone?
+A: Yes. When it opens for the first time it asks to use the microphone, and once that is allowed it is ready. There are only three settings, sound, vibration and recording quality, so setting it up for a parent, grandparent or elderly relative takes a moment.
+
+Q: Is Ivory Voice Recorder a good voice recorder for people with ADHD or anyone who is easily distracted?
+A: It was built to be calm. It does one job, the layout is the same every time, and nothing asks for your attention: no badges, no ads, no streaks or rewards, and nothing flashing. The only notification is the small Recording notice that shows while it is recording. You can put it down the moment the recording is saved. It is not a medical product and makes no health claims.
+
+Q: Does Ivory Voice Recorder work for deaf and hard-of-hearing people, or with the sound off?
+A: Mostly, yes. Every tap shows on the screen and can be felt as a gentle vibration, and the soft click is optional. While it records, the time and a moving bar show that it is listening, so you do not need to hear anything to use it. A voice recorder is about sound, so playing a recording back does need sound.
+
+Q: Can blind and low-vision people use Ivory Voice Recorder?
+A: It is designed to be. Each tap can be felt as a gentle vibration, every button has a clear label for your phone's screen reader, and the recording bar tells the screen reader whether the microphone is hearing you. The text uses Atkinson Hyperlegible Next, a typeface made for low-vision readers, and it also follows your phone's font size setting.
+
+Q: Is Ivory Voice Recorder a good app for a digital detox?
+A: Yes, if you want technology that stays out of the way. It works fully offline, with no account, no ads, no tracking, no feed, no streaks and no reminders to come back. You open it, record and close it.
+
+Q: Are my recordings backed up, and do they move to a new phone?
+A: No. Your recordings stay only on the phone where you made them, in the app's own space. The app never copies them anywhere, so they do not move to a new phone by themselves, and they are removed if you uninstall the app. To keep a recording somewhere else, use Send to share it, for example in a message or an email.
+
+Q: How much does Ivory Voice Recorder cost?
+A: The price is 2.99 US dollars, paid once. There is no subscription, no in-app purchase and no advertising. Local prices and taxes vary by country.
+
+Q: Is Ivory Voice Recorder available yet?
+A: Not yet. Ivory Voice Recorder is being prepared for release on Google Play. Check this page again soon.
+
 ## Pages
 
 - Home: https://mehrion.github.io/
 - Apps: https://mehrion.github.io/apps
 - Ivory Calculator: https://mehrion.github.io/calculator/
 - Ivory Notes: https://mehrion.github.io/notes/
+- Ivory Checklist: https://mehrion.github.io/checklist/
+- Ivory Magnifier: https://mehrion.github.io/magnifier/
+- Ivory Voice Recorder: https://mehrion.github.io/recorder/
 - About: https://mehrion.github.io/about
 - Support and contact: https://mehrion.github.io/contact (the contact email is on the Email Us button there)
 - Privacy Policy: https://mehrion.github.io/privacy-policy

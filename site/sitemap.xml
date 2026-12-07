@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-    <url><loc>https://mehrion.github.io/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+    <url><loc>https://mehrion.github.io/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
     <url>
-        <loc>https://mehrion.github.io/calculator/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+        <loc>https://mehrion.github.io/calculator/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/icon-512.png</image:loc><image:title>Ivory Calculator app icon</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-01-main-everyday-sum.webp</image:loc><image:title>Ivory Calculator showing 1,250 + 380 = 1,630</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-02-past-sums-three-sums.webp</image:loc><image:title>Ivory Calculator past sums, like a till receipt</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-03-main-percent-sum.webp</image:loc><image:title>Ivory Calculator shop-style percentages: 200 - 10% = 180</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-04-settings-all-on.webp</image:loc><image:title>Ivory Calculator settings: key sound, vibration and read aloud</image:title></image:image>
-        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-05-read-aloud-divide-sum.webp</image:loc><image:title>Ivory Calculator read aloud with a Speak button</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/phone-05-read-aloud-divide-sum.webp</image:loc><image:title>Ivory Calculator read aloud with a Read aloud button</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet-01-main-percent-sum.webp</image:loc><image:title>Ivory Calculator held sideways on an Android tablet</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet-02-past-sums-three-sums.webp</image:loc><image:title>Ivory Calculator past sums and settings on two Android tablets</image:title></image:image>
-        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet10-01-main-everyday-sum.webp</image:loc><image:title>Ivory Calculator with Speak beside past sums on a large Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet10-01-main-everyday-sum.webp</image:loc><image:title>Ivory Calculator with Read aloud beside past sums on a large Android tablet</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/calculator/tablet10-02-main-percent-sum.webp</image:loc><image:title>Ivory Calculator percentages beside settings on a large Android tablet</image:title></image:image>
     </url>
     <url>
-        <loc>https://mehrion.github.io/notes/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+        <loc>https://mehrion.github.io/notes/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/icon-512.png</image:loc><image:title>Ivory Notes app icon</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/phone-01-list-everyday-notes.webp</image:loc><image:title>Ivory Notes list of notes with Important notes at the top</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/phone-02-note-shopping-list.webp</image:loc><image:title>Ivory Notes writing a Shopping note, saved as you type</image:title></image:image>
@@ -27,11 +27,50 @@
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/tablet10-01-list-everyday-notes.webp</image:loc><image:title>Ivory Notes list and a note on a large Android tablet</image:title></image:image>
         <image:image><image:loc>https://mehrion.github.io/assets/images/apps/notes/tablet10-02-note-appointment.webp</image:loc><image:title>Ivory Notes appointment note and Recently deleted on a large Android tablet</image:title></image:image>
     </url>
-    <url><loc>https://mehrion.github.io/apps</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://mehrion.github.io/about</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-    <url><loc>https://mehrion.github.io/contact</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://mehrion.github.io/privacy-policy</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-    <url><loc>https://mehrion.github.io/terms-of-service</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-    <url><loc>https://mehrion.github.io/delete-account</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-    <url><loc>https://mehrion.github.io/child-safety</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url>
+        <loc>https://mehrion.github.io/checklist/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/icon-512.png</image:loc><image:title>Ivory Checklist app icon</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/phone-01-list-shopping.webp</image:loc><image:title>Ivory Checklist Shopping list with items to tick</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/phone-02-list-adding-with-a-suggestion.webp</image:loc><image:title>Ivory Checklist adding an item with a suggestion</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/phone-03-lists-more-lists.webp</image:loc><image:title>Ivory Checklist home screen with several lists</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/phone-04-recently-deleted-lists-and-items.webp</image:loc><image:title>Ivory Checklist Recently deleted with Restore buttons</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/phone-05-settings-defaults.webp</image:loc><image:title>Ivory Checklist settings: sound, vibration and read aloud</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/tablet-01-list-shopping.webp</image:loc><image:title>Ivory Checklist held sideways on an Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/tablet-02-lists-more-lists.webp</image:loc><image:title>Ivory Checklist lists and Recently deleted on two Android tablets</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/tablet10-01-list-shopping.webp</image:loc><image:title>Ivory Checklist Shopping list and lists on a large Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/checklist/tablet10-02-list-adding-with-a-suggestion.webp</image:loc><image:title>Ivory Checklist adding with a suggestion and Recently deleted on a large Android tablet</image:title></image:image>
+    </url>
+    <url>
+        <loc>https://mehrion.github.io/magnifier/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/icon-512.png</image:loc><image:title>Ivory Magnifier app icon</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/phone-01-live-twice-the-size.webp</image:loc><image:title>Ivory Magnifier live camera picture at twice the size</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/phone-02-held-moved-closer.webp</image:loc><image:title>Ivory Magnifier held picture with Left, Right, Up and Down</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/phone-03-colours-yellow-on-black.webp</image:loc><image:title>Ivory Magnifier reading colours: yellow on black</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/phone-04-live-the-light-on-closer.webp</image:loc><image:title>Ivory Magnifier with the light turned on</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/phone-05-settings-opens-at-eight-times.webp</image:loc><image:title>Ivory Magnifier settings with reading colours and the size it opens at</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/tablet-01-live-twice-the-size.webp</image:loc><image:title>Ivory Magnifier held sideways on an Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/tablet-02-held-moved-closer.webp</image:loc><image:title>Ivory Magnifier held picture and yellow on black on two Android tablets</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/tablet10-01-live-twice-the-size.webp</image:loc><image:title>Ivory Magnifier live and held pictures on a large Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/magnifier/tablet10-02-colours-yellow-on-black.webp</image:loc><image:title>Ivory Magnifier yellow on black and the light on a large Android tablet</image:title></image:image>
+    </url>
+    <url>
+        <loc>https://mehrion.github.io/recorder/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/icon-512.png</image:loc><image:title>Ivory Voice Recorder app icon</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/phone-01-home-everyday-recordings.webp</image:loc><image:title>Ivory Voice Recorder list of recordings with the Record button</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/phone-02-recording-recording.webp</image:loc><image:title>Ivory Voice Recorder recording screen with the time in words and a moving bar</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/phone-03-playback-playing-slower.webp</image:loc><image:title>Ivory Voice Recorder playing a recording slower with Back and Forward 10 seconds</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/phone-04-title-named.webp</image:loc><image:title>Ivory Voice Recorder naming a recording in the Title box</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/phone-05-recently-deleted-recordings.webp</image:loc><image:title>Ivory Voice Recorder Recently deleted with Restore buttons</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/tablet-01-home-everyday-recordings.webp</image:loc><image:title>Ivory Voice Recorder held sideways on an Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/tablet-02-playback-playing-slower.webp</image:loc><image:title>Ivory Voice Recorder playing slower and recording on two Android tablets</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/tablet10-01-home-everyday-recordings.webp</image:loc><image:title>Ivory Voice Recorder recordings and recording screen on a large Android tablet</image:title></image:image>
+        <image:image><image:loc>https://mehrion.github.io/assets/images/apps/recorder/tablet10-02-playback-playing-slower.webp</image:loc><image:title>Ivory Voice Recorder playing slower and Recently deleted on a large Android tablet</image:title></image:image>
+    </url>
+    <url><loc>https://mehrion.github.io/apps</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mehrion.github.io/about</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://mehrion.github.io/contact</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+    <url><loc>https://mehrion.github.io/privacy-policy</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+    <url><loc>https://mehrion.github.io/terms-of-service</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url><loc>https://mehrion.github.io/delete-account</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+    <url><loc>https://mehrion.github.io/child-safety</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>
