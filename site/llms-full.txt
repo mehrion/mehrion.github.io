@@ -133,7 +133,9 @@ A: Yes. Ivory Calculator is available now on Google Play: https://play.google.co
 ## Ivory Notes
 
 URL: https://mehrion.github.io/notes/
-Status: coming soon to Google Play (not released yet)
+Status: available now on Google Play
+Google Play: https://play.google.com/store/apps/details?id=com.mehrion.notes
+Version: 1.0.0
 Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
 Platform: Android 8.0 and newer, phones and tablets
 Permissions: none (no internet permission)
@@ -200,7 +202,7 @@ Q: How much does Ivory Notes cost?
 A: The price is 2.99 US dollars, paid once. There is no subscription, no in-app purchase and no advertising. Local prices and taxes vary by country.
 
 Q: Is Ivory Notes available yet?
-A: Not yet. Ivory Notes is being prepared for release on Google Play. Check this page again soon.
+A: Yes. Ivory Notes is available now on Google Play: https://play.google.com/store/apps/details?id=com.mehrion.notes
 
 ## Ivory Checklist
 
