@@ -62,7 +62,7 @@ Built the same way every time: one shared design system; one calm light theme (w
 
 ## Ivory Calculator
 
-URL: https://mehrion.github.io/calculator/
+URL: https://mehrion.github.io/calculator
 Status: available now on Google Play
 Google Play: https://play.google.com/store/apps/details?id=com.mehrion.calculator
 Version: 2.3.0
@@ -132,7 +132,7 @@ A: Yes. Ivory Calculator is available now on Google Play: https://play.google.co
 
 ## Ivory Notes
 
-URL: https://mehrion.github.io/notes/
+URL: https://mehrion.github.io/notes
 Status: available now on Google Play
 Google Play: https://play.google.com/store/apps/details?id=com.mehrion.notes
 Version: 1.0.0
@@ -206,7 +206,7 @@ A: Yes. Ivory Notes is available now on Google Play: https://play.google.com/sto
 
 ## Ivory Checklist
 
-URL: https://mehrion.github.io/checklist/
+URL: https://mehrion.github.io/checklist
 Status: coming soon to Google Play (not released yet)
 Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
 Platform: Android 8.0 and newer, phones and tablets
@@ -279,7 +279,7 @@ A: The price is 2.99 US dollars, paid once. There is no subscription, no in-app 
 
 ## Ivory Magnifier
 
-URL: https://mehrion.github.io/magnifier/
+URL: https://mehrion.github.io/magnifier
 Status: coming soon to Google Play (not released yet)
 Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
 Platform: Android 8.0 and newer, phones and tablets with a camera
@@ -349,7 +349,7 @@ A: Not yet. Ivory Magnifier is being prepared for release on Google Play. Check 
 
 ## Ivory Voice Recorder
 
-URL: https://mehrion.github.io/recorder/
+URL: https://mehrion.github.io/recorder
 Status: coming soon to Google Play (not released yet)
 Price: $2.99 USD, one-time purchase (no subscription, no in-app purchases, no ads)
 Platform: Android 8.0 and newer, phones and tablets
@@ -425,11 +425,11 @@ A: Not yet. Ivory Voice Recorder is being prepared for release on Google Play. C
 
 - Home: https://mehrion.github.io/
 - Apps: https://mehrion.github.io/apps
-- Ivory Calculator: https://mehrion.github.io/calculator/
-- Ivory Notes: https://mehrion.github.io/notes/
-- Ivory Checklist: https://mehrion.github.io/checklist/
-- Ivory Magnifier: https://mehrion.github.io/magnifier/
-- Ivory Voice Recorder: https://mehrion.github.io/recorder/
+- Ivory Calculator: https://mehrion.github.io/calculator
+- Ivory Notes: https://mehrion.github.io/notes
+- Ivory Checklist: https://mehrion.github.io/checklist
+- Ivory Magnifier: https://mehrion.github.io/magnifier
+- Ivory Voice Recorder: https://mehrion.github.io/recorder
 - About: https://mehrion.github.io/about
 - Support and contact: https://mehrion.github.io/contact (the contact email is on the Email Us button there)
 - Privacy Policy: https://mehrion.github.io/privacy-policy

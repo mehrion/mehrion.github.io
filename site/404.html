@@ -52,6 +52,13 @@
         </div>
     </div>
 </main>
+<script>
+// Old app links ended in a slash (/calculator/); app pages now live at /calculator.
+(function () {
+    var m = /^\/(calculator|notes|checklist|magnifier|recorder)\/$/.exec(location.pathname);
+    if (m) location.replace('/' + m[1] + location.search + location.hash);
+})();
+</script>
 
 <!-- layout:footer:start -->
 <footer class="site-footer">

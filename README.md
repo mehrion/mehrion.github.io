@@ -2,12 +2,12 @@
 
 Static website for **mehrion** and **Ivory**, a family of simple Android apps with no ads, no account and no internet permission: **https://mehrion.github.io**
 
-It hosts a page per app (for example `/calculator/`), plus the pages app stores such as Google Play need for each listing: Privacy Policy, Terms of Service, Account & Data Deletion, Child Safety Standards, Support/Contact, plus Home, Apps and About.
+It hosts a page per app (for example `/calculator`), plus the pages app stores such as Google Play need for each listing: Privacy Policy, Terms of Service, Account & Data Deletion, Child Safety Standards, Support/Contact, plus Home, Apps and About.
 
 ## Structure
 
 - `site/`: everything that gets published (HTML, CSS, JS, images, `sitemap.xml`, `robots.txt`, `llms.txt`)
-- `site/<app>/index.html`: one page per app, served at `/<app>/`
+- `site/<app>.html`: one page per app, served at `/<app>` (a single file, never a folder)
 - `partials/`: shared header and footer, synced into every page
 - `templates/`: starting points for new pages (not published)
 - `scripts/site.mjs`: zero-dependency `sync` and `check` tooling (also checks SEO tags and JSON-LD)

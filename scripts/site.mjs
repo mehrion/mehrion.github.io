@@ -15,7 +15,7 @@ const ORIGIN = 'https://mehrion.github.io';
 const REQUIRED_PAGES = [
     'index.html', 'privacy-policy.html', 'terms-of-service.html',
     'delete-account.html', 'child-safety.html', 'contact.html', 'about.html', 'apps.html', '404.html',
-    'calculator/index.html', 'notes/index.html', 'checklist/index.html', 'magnifier/index.html', 'recorder/index.html',
+    'calculator.html', 'notes.html', 'checklist.html', 'magnifier.html', 'recorder.html',
 ];
 const REQUIRED_FILES = ['robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png'];
 const NOT_IN_SITEMAP = ['404.html'];
@@ -47,8 +47,9 @@ function walk(dir) {
 const pages = () => walk(SITE).filter((f) =>
     f.endsWith('.html') && !read(f).startsWith('google-site-verification: '));
 const urlPath = (file) => '/' + relative(SITE, file).replaceAll('\\', '/');
-// Public URL path, never ending in .html (owner rule): / for the home page, /calculator/ for
-// calculator/index.html and /apps for apps.html (GitHub Pages serves apps.html at /apps).
+// Public URL path, never ending in .html or a slash (owner rule): / for the home page, /apps for
+// apps.html and /calculator for calculator.html (GitHub Pages serves name.html at /name). App pages are
+// single files, not folders: a folder page would only be reachable at /name/ with a trailing slash.
 const publicPath = (file) => urlPath(file).replace(/index\.html$/, '').replace(/\.html$/, '');
 // File behind a public URL path, or null: tries the exact file, then .html, then /index.html.
 function fileForUrl(rel) {
@@ -108,6 +109,10 @@ function check() {
         if (!/\.(html|txt|xml)$/.test(file) || read(file).startsWith('google-site-verification: ')) continue;
         for (const m of read(file).matchAll(/(?:https:\/\/mehrion\.github\.io)?\/[A-Za-z0-9_\/-]*[A-Za-z0-9_-]\.html\b/g)) {
             if (!/\/404\.html$/.test(m[0])) errors.push(`${urlPath(file)}: URL ${m[0]} ends in .html: use the clean URL without it`);
+        }
+        // Owner rule: no trailing slash either (/calculator, never /calculator/). Folders under /assets/ are not pages.
+        for (const m of read(file).matchAll(/(?:href="|https:\/\/mehrion\.github\.io)(\/[A-Za-z0-9_\/-]*[A-Za-z0-9_-])\/(?=["#<\s):])/g)) {
+            if (!m[1].startsWith('/assets/')) errors.push(`${urlPath(file)}: URL ${m[0]}/ ends in a slash: use ${m[1]} without it`);
         }
     }
 
@@ -177,7 +182,7 @@ function check() {
         }
 
         // Product page structure (owner rules): phone + tablet gallery, 6 feature boxes, no policies section.
-        if (/^\/[^/]+\/index\.html$/.test(p)) {
+        if (html.includes('class="app-hero"')) {
             const galleries = [...html.matchAll(/<h3 class="gallery-title">([^<]+)<\/h3>/g)].map((m) => m[1]);
             if (galleries.join('|') !== 'On a phone|On a tablet') errors.push(`${p}: gallery must be exactly "On a phone" and "On a tablet" (found: ${galleries.join(', ') || 'none'})`);
             const features = /What it does\.[\s\S]*?<\/section>/.exec(html)?.[0] ?? '';
